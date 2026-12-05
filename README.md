@@ -1,6 +1,6 @@
 # EarnTrack
 
-#### Video Demo: <video src="https://github.com/ahmetcanisik/earntrack/raw/refs/heads/main/EarnTrack.mp4" width="640" height="360" controls></video>
+#### Video Demo: https://www.youtube.com/watch?v=cla4Kyp5hDw
 
 ## Description
 
